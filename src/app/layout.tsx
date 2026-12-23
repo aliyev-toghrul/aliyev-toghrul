@@ -18,11 +18,11 @@ export const metadata: Metadata = {
     "Portfolio of Toghrul Aliyev, ML / AI engineer and Data Science student at BEU × INHA University: computer vision research, Kaggle competitions, time-series ML, LLM agents and shipped team products.",
   icons: {
     icon: [
-      { url: "/Arch_Logo.jpeg", sizes: "32x32", type: "image/jpeg" },
+      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
     ],
-    shortcut: "/Arch_Logo.jpeg",
+    shortcut: "/favicon-32.png",
     apple: [
-      { url: "/Arch_Logo.jpeg", sizes: "180x180", type: "image/jpeg" },
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
   keywords: [

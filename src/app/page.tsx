@@ -337,6 +337,12 @@ export default function Home() {
 
   return (
     <div className="min-h-screen t-bg t-body font-sans selection:bg-blue-900/40">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-blue-700 focus:text-white focus:text-sm focus:font-semibold"
+      >
+        Skip to content
+      </a>
       {/* Floating theme toggle — fixed to page corner */}
       <button
         onClick={toggleTheme}
@@ -356,15 +362,18 @@ export default function Home() {
         <aside className="w-full lg:w-[280px] lg:sticky lg:top-10 t-surface t-border border rounded-3xl p-8 flex flex-col items-center shrink-0">
           <div className="t-icon-bg rounded-3xl p-4 mb-6 shadow-xl avatar-wrap">
             <img
-              src="/Profile_Photo.png"
+              src="/Profile_Photo.webp"
               alt="Toghrul Aliyev"
+              width={128}
+              height={128}
+              decoding="async"
               className="w-24 h-24 lg:w-32 lg:h-32 rounded-3xl object-cover t-surface"
             />
           </div>
 
           <div className="text-center mb-8">
             <h1 className="text-xl font-bold t-heading mb-3">Toghrul Aliyev</h1>
-            <span className="px-4 py-1.5 bg-[#06061e] text-xs font-semibold text-blue-200 rounded-lg border border-blue-800">
+            <span className="px-4 py-1.5 bg-[#0f1f4d] text-xs font-semibold text-blue-100 rounded-lg border border-blue-700/70">
               ML / AI Engineer
             </span>
           </div>
@@ -407,23 +416,23 @@ export default function Home() {
             <a
               href="/Toghrul_Aliyev_CV.pdf"
               download="Toghrul_Aliyev_CV.pdf"
-              className="w-full flex items-center justify-center gap-2 px-4 py-3 bg-[#06061e] rounded-xl text-blue-200 text-xs font-semibold hover:bg-[#0a0a2e] transition-all border border-blue-800"
+              className="w-full flex items-center justify-center gap-2 px-4 py-3 bg-[#0f1f4d] rounded-xl text-blue-100 text-xs font-semibold hover:bg-[#172c6b] transition-colors border border-blue-700/70"
             >
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
               Download CV
             </a>
 
             <div className="flex justify-center gap-4 pt-1">
-              <a href="https://github.com/aliyev-toghrul" target="_blank" aria-label="GitHub" className="sidebar-icon text-slate-500 hover:text-cyan-400 transition-colors">
+              <a href="https://github.com/aliyev-toghrul" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="sidebar-icon t-faint transition-colors">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
               </a>
-              <a href="https://www.linkedin.com/in/aliyevtoghrul/" target="_blank" aria-label="LinkedIn" className="sidebar-icon text-slate-500 hover:text-cyan-400 transition-colors">
+              <a href="https://www.linkedin.com/in/aliyevtoghrul/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="sidebar-icon t-faint transition-colors">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
               </a>
-              <a href="https://www.kaggle.com/toghrulaliyev" target="_blank" rel="noopener noreferrer" aria-label="Kaggle" className="sidebar-icon text-slate-500 hover:text-cyan-400 transition-colors">
+              <a href="https://www.kaggle.com/toghrulaliyev" target="_blank" rel="noopener noreferrer" aria-label="Kaggle" className="sidebar-icon t-faint transition-colors">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.358"/></svg>
               </a>
-              <a href="https://medium.com/@toghrul.aliyev" target="_blank" rel="noopener noreferrer" aria-label="Medium" className="sidebar-icon text-slate-500 hover:text-cyan-400 transition-colors">
+              <a href="https://medium.com/@toghrul.aliyev" target="_blank" rel="noopener noreferrer" aria-label="Medium" className="sidebar-icon t-faint transition-colors">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <defs>
                     <mask id="medium-new-mask">
@@ -444,7 +453,7 @@ export default function Home() {
                   <rect width="24" height="24" rx="4.5" fill="currentColor" mask="url(#medium-new-mask)" />
                 </svg>
               </a>
-              <a href="https://x.com/ToghrulA69554" target="_blank" rel="noopener noreferrer" aria-label="X" className="sidebar-icon text-slate-500 hover:text-cyan-400 transition-colors">
+              <a href="https://x.com/ToghrulA69554" target="_blank" rel="noopener noreferrer" aria-label="X" className="sidebar-icon t-faint transition-colors">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
               </a>
             </div>
@@ -455,12 +464,14 @@ export default function Home() {
         <div className="flex-1 w-full min-w-0 flex flex-col gap-6 relative">
 
           {/* Desktop Nav */}
-          <nav className="absolute top-0 right-0 z-10 hidden lg:flex t-surface t-border border rounded-bl-3xl rounded-tr-3xl overflow-hidden px-2 items-center">
+          <nav aria-label="Primary navigation" className="absolute top-0 right-0 z-10 hidden lg:flex t-surface t-border border rounded-bl-3xl rounded-tr-3xl overflow-hidden px-2 items-center">
             {tabs.map((tab) => (
               <button
                 key={tab}
+                type="button"
                 onClick={() => setActiveTab(tab)}
-                className={`nav-tab px-6 py-2.5 my-2 mx-1 text-sm font-medium transition-all rounded-lg ${
+                aria-current={activeTab === tab ? "page" : undefined}
+                className={`nav-tab px-6 py-2.5 my-2 mx-1 text-sm font-medium transition-colors rounded-lg ${
                   activeTab === tab ? "t-accent-t active nav-active" : "t-muted hover:t-body"
                 }`}
               >
@@ -470,13 +481,15 @@ export default function Home() {
           </nav>
 
           {/* Mobile Nav */}
-          <nav className="lg:hidden t-surface t-border border rounded-2xl flex justify-around p-2">
+          <nav aria-label="Mobile navigation" className="lg:hidden t-surface t-border border rounded-2xl flex justify-around p-2">
             {tabs.map((tab) => (
               <button
                 key={tab}
+                type="button"
                 onClick={() => setActiveTab(tab)}
+                aria-current={activeTab === tab ? "page" : undefined}
                 className={`px-3 py-2.5 text-xs font-medium rounded-xl transition-colors ${
-                  activeTab === tab ? "t-icon-bg text-blue-300" : "text-slate-400"
+                  activeTab === tab ? "t-icon-bg t-accent-t" : "t-muted"
                 }`}
               >
                 {tab}
@@ -485,12 +498,12 @@ export default function Home() {
           </nav>
 
           {/* Main Article */}
-          <article className="t-bg t-border border rounded-3xl p-6 lg:p-10 min-h-[600px]">
+          <article id="main-content" className="t-bg t-border border rounded-3xl p-6 lg:p-10 min-h-[600px]">
             <header className="mb-8">
               <h2 className="text-3xl font-bold t-heading mb-2">
                 {activeTab}
               </h2>
-              <div className="w-10 h-1 bg-[#06061e] rounded-full"></div>
+              <div className="w-10 h-1 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full"></div>
             </header>
 
             {/* ── ABOUT ── */}
@@ -574,7 +587,7 @@ export default function Home() {
                 <a
                   href="/Toghrul_Aliyev_CV.pdf"
                   download="Toghrul_Aliyev_CV.pdf"
-                  className="inline-flex items-center gap-2 px-5 py-3 bg-[#06061e] rounded-xl text-blue-200 text-sm font-semibold hover:bg-[#0a0a2e] transition-all border border-[#1e3a8a]"
+                  className="inline-flex items-center gap-2 px-5 py-3 bg-[#0f1f4d] rounded-xl text-blue-100 text-sm font-semibold hover:bg-[#172c6b] transition-colors border border-blue-700/70"
                 >
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                   Download Full CV (PDF)
@@ -766,7 +779,7 @@ export default function Home() {
                   {blogPosts.map((post) => (
                     <div key={post.title} className="glow-card t-card t-border border rounded-2xl overflow-hidden group">
                       <div className="relative overflow-hidden h-44">
-                        <img src={post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                        <img src={post.image} alt={post.title} width={640} height={360} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                         <div className="absolute top-3 left-3">
                           <span className="text-[10px] px-2.5 py-1 bg-blue-600 text-white rounded-full font-semibold backdrop-blur-sm shadow-lg shadow-blue-500/30">{post.tag}</span>
                         </div>
@@ -813,22 +826,33 @@ export default function Home() {
                       href: "#",
                       icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>,
                     },
-                  ].map((item, i) => (
-                    <a
-                      key={i}
-                      href={item.href}
-                      target={item.href.startsWith("http") ? "_blank" : undefined}
-                      className="glow-card flex items-center gap-3 bg-[#14171e] border border-[#1f2535] rounded-2xl p-4 hover:border-blue-500/50 transition-all group"
-                    >
-                      <div className="w-9 h-9 rounded-xl bg-[#06061e] border border-[#1e3a8a] flex items-center justify-center text-blue-300 shrink-0">
-                        {item.icon}
-                      </div>
-                      <div className="min-w-0">
-                        <p className="text-[10px] uppercase t-faint font-bold tracking-wider">{item.label}</p>
-                        <p className="text-xs t-body truncate group-hover:text-cyan-400 transition-colors">{item.value}</p>
-                      </div>
-                    </a>
-                  ))}
+                  ].map((item, i) => {
+                    const cardClass = "glow-card flex items-center gap-3 t-card t-border border rounded-2xl p-4 hover:border-blue-500/50 transition-colors group";
+                    const inner = (
+                      <>
+                        <div className="w-9 h-9 rounded-xl bg-[#0f1f4d] border border-blue-700/70 flex items-center justify-center text-blue-100 shrink-0">
+                          {item.icon}
+                        </div>
+                        <div className="min-w-0">
+                          <p className="text-[10px] uppercase t-faint font-bold tracking-wider">{item.label}</p>
+                          <p className="text-xs t-body truncate group-hover:text-[var(--accent2)] transition-colors">{item.value}</p>
+                        </div>
+                      </>
+                    );
+                    return item.href === "#" ? (
+                      <div key={i} className={cardClass}>{inner}</div>
+                    ) : (
+                      <a
+                        key={i}
+                        href={item.href}
+                        target={item.href.startsWith("http") ? "_blank" : undefined}
+                        rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                        className={cardClass}
+                      >
+                        {inner}
+                      </a>
+                    );
+                  })}
                 </div>
 
                 {/* Contact Form */}
@@ -839,39 +863,42 @@ export default function Home() {
                 >
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="text-xs t-muted mb-1.5 block">Full Name</label>
+                      <label htmlFor="contact-name" className="text-xs t-muted mb-1.5 block">Full Name</label>
                       <input
+                        id="contact-name"
                         type="text"
                         name="name"
                         placeholder="John Doe"
                         required
-                        className="w-full bg-[#14171e] border border-[#1f2535] rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-blue-500/60 transition-colors"
+                        className="w-full t-card t-border border rounded-xl px-4 py-3 text-sm t-body placeholder:text-[var(--faint)] focus:outline-none focus:border-blue-500/60 transition-colors"
                       />
                     </div>
                     <div>
-                      <label className="text-xs text-zinc-400 mb-1.5 block">Email Address</label>
+                      <label htmlFor="contact-email" className="text-xs t-muted mb-1.5 block">Email Address</label>
                       <input
+                        id="contact-email"
                         type="email"
                         name="email"
                         placeholder="john@example.com"
                         required
-                        className="w-full bg-[#14171e] border border-[#1f2535] rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-blue-500/60 transition-colors"
+                        className="w-full t-card t-border border rounded-xl px-4 py-3 text-sm t-body placeholder:text-[var(--faint)] focus:outline-none focus:border-blue-500/60 transition-colors"
                       />
                     </div>
                   </div>
                   <div>
-                    <label className="text-xs text-zinc-400 mb-1.5 block">Your Message</label>
+                    <label htmlFor="contact-message" className="text-xs t-muted mb-1.5 block">Your Message</label>
                     <textarea
+                      id="contact-message"
                       name="message"
                       rows={5}
                       placeholder="Write your message here..."
                       required
-                      className="w-full bg-[#14171e] border border-[#1f2535] rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-blue-500/60 transition-colors resize-none"
+                      className="w-full t-card t-border border rounded-xl px-4 py-3 text-sm t-body placeholder:text-[var(--faint)] focus:outline-none focus:border-blue-500/60 transition-colors resize-none"
                     />
                   </div>
                   <button
                     type="submit"
-                    className="w-full flex items-center justify-center gap-2 py-3.5 bg-[#06061e] text-blue-200 font-semibold rounded-xl hover:bg-[#0a0a2e] transition-all text-sm border border-blue-800"
+                    className="w-full flex items-center justify-center gap-2 py-3.5 bg-[#0f1f4d] text-blue-100 font-semibold rounded-xl hover:bg-[#172c6b] transition-colors text-sm border border-blue-700/70"
                   >
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
                     Send Message
