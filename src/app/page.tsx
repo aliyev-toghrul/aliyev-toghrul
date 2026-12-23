@@ -1,16 +1,26 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useSyncExternalStore } from "react";
+
+const subscribeTheme = (cb: () => void) => {
+  window.addEventListener("storage", cb);
+  window.addEventListener("theme-change", cb);
+  return () => {
+    window.removeEventListener("storage", cb);
+    window.removeEventListener("theme-change", cb);
+  };
+};
+const getThemeSnapshot = () => localStorage.getItem("theme") !== "light";
+const getThemeServerSnapshot = () => true;
 
 export default function Home() {
   const [activeTab, setActiveTab] = useState("About");
   const [portfolioFilter, setPortfolioFilter] = useState("All");
-  const [isDark, setIsDark] = useState(true);
-
-  useEffect(() => {
-    const saved = localStorage.getItem("theme");
-    if (saved === "light") setIsDark(false);
-  }, []);
+  const isDark = useSyncExternalStore(
+    subscribeTheme,
+    getThemeSnapshot,
+    getThemeServerSnapshot
+  );
 
   useEffect(() => {
     if (isDark) {
@@ -21,9 +31,8 @@ export default function Home() {
   }, [isDark]);
 
   const toggleTheme = () => {
-    const next = !isDark;
-    setIsDark(next);
-    localStorage.setItem("theme", next ? "dark" : "light");
+    localStorage.setItem("theme", isDark ? "light" : "dark");
+    window.dispatchEvent(new Event("theme-change"));
   };
 
   useEffect(() => {
