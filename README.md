@@ -1,84 +1,96 @@
-<div align="center">
+<h1 align="center">Hey <img src="./profile-assets/developer.gif" alt="" height="30" width="30" /> I'm Toghrul Aliyev</h1>
 
-# 👋 Hi, I'm Toghrul Aliyev
+<p align="center">
+  <img src="./profile-assets/banner.gif" alt="Late-night coding desk pixel art" width="100%" />
+</p>
 
-### Data Analyst | ML / AI Engineer | Data Science Student
+## About Me
 
-[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-111318?style=for-the-badge)](https://toghrulaliyev.vercel.app)
-[![Visit Website](https://img.shields.io/badge/VISIT_WEBSITE-1d4ed8?style=for-the-badge)](https://toghrulaliyev.vercel.app)
+- Sophomore in **B.S. Data Science & Analytics** (BEU x Inha University dual degree, Class of 2029), based in Baku, Azerbaijan.
+- Undergraduate researcher in the **Inha University Sensor & Vision Collaboration**, working on depth/motion feature modeling and grouped validation (`HistGradientBoosting`, `GroupKFold`).
+- Section Leader at **Stanford Code in Place** and Co-Founder / Lead of **Academic Exchange Network** (600+ member student tech community).
+- Focused on applied ML pipelines, leak-free temporal validation, Kaggle competitions, and Linux systems (Arch + Hyprland).
+- Portfolio: [toghrulaliyev.vercel.app](https://toghrulaliyev.vercel.app) · Contact: [toghrulaliyev724@gmail.com](mailto:toghrulaliyev724@gmail.com)
 
-*Passionate about turning messy, real-world data into reliable AI systems. I build end-to-end ML pipelines, RAG systems, and automation workflows — and I ship things fast under pressure.*
+## Selected Projects
 
-</div>
+<details>
+<summary><strong>ady-datarace-occupancy</strong> · Python · Temporal Forecasting & Validation</summary>
+<br>
+Train occupancy forecasting for ADY DataRace. Built around leak-free temporal validation, cold-start evaluation scenarios, pre-registered challenger tests, and 131+ automated tests.
+<br><a href="https://github.com/aliyev-toghrul/ady-datarace-occupancy">View repository</a>
+</details>
 
----
+<details>
+<summary><strong>rsna-knee-abnormality</strong> · PyTorch / Python · Medical Computer Vision (Kaggle)</summary>
+<br>
+RSNA 2026 Knee Abnormality Detection competition codebase: 5-fold DINOv2 training pipelines and team DINOv3 rank-mean ensemble (0.899 private / 0.922 public ROC-AUC).
+<br><a href="https://github.com/aliyev-toghrul/rsna-knee-abnormality">View repository</a>
+</details>
 
-### 🚀 About Me
+<details>
+<summary><strong>gemma4-developer-agent</strong> · Python · Autonomous Bug-Fixing Agent (Kaggle)</summary>
+<br>
+Gemma 4 (31B) autonomous bug-fixing agent for Google's Kaggle Gemma 4 Developer Agent Competition, with paired A/B evaluations and trace analysis.
+<br><a href="https://github.com/aliyev-toghrul/gemma4-developer-agent">View repository</a>
+</details>
 
-- 🏢 Completed AI Engineering Internship at **Microsoft AI Innovators Summer Program** (May – Jul 2026) — built RAG systems & analytical pipelines led by Barbaros Günay
-- 🔬 Engineered [DTS Thermodynamic ML Modeling](https://github.com/aliyev-toghrul/DTS-Thermodynamic-ML-Modeling) — physics-informed PyTorch ConvLSTM pipeline predicting wellbore flow rates from 1GB+ (~26M rows) fiber-optic sensor telemetry (R² = 0.94)
-- 🔐 Shipped [ZeroT](https://zerot.vercel.app) — AI-native cybersecurity platform, GDG Baku Hackathon Finalist
-- 📊 Specializing in data analysis, ETL pipelines, and statistical modelling for real-world datasets
-- 🎯 Competing on Kaggle and building applied ML systems in public
-- 🌱 Diving deeper into LLM integration, NLP, and agentic automation
-- 📫 Reach me at: toghrulaliyev724@gmail.com
+<details>
+<summary><strong>ember</strong> · Kotlin · Personal Android Productivity App</summary>
+<br>
+Native Android productivity app with two-way Google Tasks synchronization.
+<br><a href="https://github.com/aliyev-toghrul/ember">View repository</a>
+</details>
 
----
+<details>
+<summary><strong>deep-ml</strong> · Python · ML Fundamentals & Labs</summary>
+<br>
+Machine learning fundamentals, from-scratch implementations, and lab solutions.
+<br><a href="https://github.com/aliyev-toghrul/deep-ml">View repository</a>
+</details>
 
-### 🛠️ Tech Stack
+## Languages & Tools
 
-**Core Technologies**
+**Languages**
 
-[![core](https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,cpp)](https://skillicons.dev)
+![Python](https://img.shields.io/badge/-Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)
+![SQL](https://img.shields.io/badge/-SQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1)
+![C++](https://img.shields.io/badge/-C++-0d1117?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Bash](https://img.shields.io/badge/-Bash-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25)
 
-**Data Collection & NLP**
+**ML & Data**
 
-[![nlp](https://skillicons.dev/icons?i=selenium)](https://skillicons.dev)
-`Firecrawl` `Jina` `BeautifulSoup` `Playwright` `spaCy`
+![PyTorch](https://img.shields.io/badge/-PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-0d1117?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![XGBoost](https://img.shields.io/badge/-XGBoost-0d1117?style=flat-square&logo=python&logoColor=3399FF)
+![pandas](https://img.shields.io/badge/-pandas-0d1117?style=flat-square&logo=pandas&logoColor=8B7FFF)
+![NumPy](https://img.shields.io/badge/-NumPy-0d1117?style=flat-square&logo=numpy&logoColor=4DABCF)
+![Jupyter](https://img.shields.io/badge/-Jupyter-0d1117?style=flat-square&logo=jupyter&logoColor=F37626)
 
-**AI / LLMs**
+**Systems & Tools**
 
-[![ai](https://skillicons.dev/icons?i=fastapi)](https://skillicons.dev)
-`Gemini 2.5` `Claude SDK` `GPT SDK` `Groq` `LangChain` `Hugging Face Transformers`
+![Arch Linux](https://img.shields.io/badge/-Arch%20Linux-0d1117?style=flat-square&logo=archlinux&logoColor=1793D1)
+![Git](https://img.shields.io/badge/-Git-0d1117?style=flat-square&logo=git&logoColor=F05032)
+![Docker](https://img.shields.io/badge/-Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)
+![Django](https://img.shields.io/badge/-Django-0d1117?style=flat-square&logo=django&logoColor=44B78B)
+![FastAPI](https://img.shields.io/badge/-FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1)
 
-**Automation & Infra**
+## Activity
 
-[![infra](https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,vercel)](https://skillicons.dev)
-`n8n` `Make.com` `Telegram Bot API`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-assets/activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-assets/activity-light.svg" />
+    <img src="./profile-assets/activity-dark.svg" alt="GitHub contribution activity for @aliyev-toghrul" width="100%" />
+  </picture>
+</p>
 
-**Databases**
+## Connect
 
-[![db](https://skillicons.dev/icons?i=mongodb,firebase,supabase)](https://skillicons.dev)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=ffffff)](https://toghrulaliyev.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0d1117?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/aliyevtoghrul/)
+[![Kaggle](https://img.shields.io/badge/-Kaggle-0d1117?style=flat-square&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/toghrulaliyev)
+[![Email](https://img.shields.io/badge/-Email-0d1117?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:toghrulaliyev724@gmail.com)
 
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-[![stats](https://github-readme-stats.vercel.app/api?username=aliyev-toghrul&hide_title=true&show_icons=true&include_all_commits=true&count_private=true&theme=midnight-purple&hide_border=true&bg_color=0c0e12)](https://github.com/aliyev-toghrul)
-[![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aliyev-toghrul&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0c0e12)](https://github.com/aliyev-toghrul)
-
-[![streak](https://streak-stats.demolab.com?user=aliyev-toghrul&mode=daily&theme=midnight-purple&hide_border=true&border_radius=5&background=0c0e12)](https://github.com/aliyev-toghrul)
-
-</div>
-
----
-
-### 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/toghrul-aliyev17)
-[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:toghrulaliyev724@gmail.com)
-[![Kaggle](https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/toghrulaliyev)
-
-</div>
-
-<div align="center">
-
-📩 *Open to collaborating on AI/ML, data science, and automation projects!*
-
-</div>
-
-
+Open to collaborating on applied ML, data science, and systems projects. Let's get in touch.
