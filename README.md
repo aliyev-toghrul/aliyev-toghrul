@@ -93,6 +93,7 @@ Machine learning fundamentals, from-scratch implementations, and lab solutions.
 [![Kaggle](https://img.shields.io/badge/-Kaggle-0d1117?style=flat-square&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/toghrulaliyev)
 [![Medium](https://img.shields.io/badge/-Medium-0d1117?style=flat-square&logo=medium&logoColor=ffffff)](https://medium.com/@toghrul.aliyev)
 [![X](https://img.shields.io/badge/-X-0d1117?style=flat-square&logo=x&logoColor=ffffff)](https://x.com/ToghrulA69554)
+[![ORCID](https://img.shields.io/badge/-ORCID-0d1117?style=flat-square&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0009-2641-3632)
 [![Email](https://img.shields.io/badge/-Email-0d1117?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:toghrulaliyev724@gmail.com)
 
 Open to collaborating on applied ML, data science, and systems projects. Let's get in touch.

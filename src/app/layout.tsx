@@ -63,6 +63,7 @@ const jsonLd = {
     "https://www.linkedin.com/in/aliyevtoghrul",
     "https://github.com/aliyev-toghrul",
     "https://www.kaggle.com/toghrulaliyev",
+    "https://orcid.org/0009-0009-2641-3632",
   ],
   alumniOf: {
     "@type": "EducationalOrganization",
