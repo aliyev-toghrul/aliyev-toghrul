@@ -305,14 +305,20 @@ def render_svg(data: dict, theme_name: str, updated_date: str) -> str:
 
 def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    if TOKEN:
-        try:
+    # Prefer public contributions page so private-contribution counts shown on profile match exactly.
+    data = None
+    try:
+        pub = fetch_via_public_fallback(USERNAME)
+        if pub["days"]:
+            data = pub
+    except Exception as exc:
+        print(f"Public fetch failed ({exc}), falling back to GraphQL", file=sys.stderr)
+
+    if data is None:
+        if TOKEN:
             data = fetch_via_graphql(USERNAME, TOKEN)
-        except Exception as exc:
-            print(f"GraphQL failed ({exc}), falling back to public scrape", file=sys.stderr)
-            data = fetch_via_public_fallback(USERNAME)
-    else:
-        data = fetch_via_public_fallback(USERNAME)
+        else:
+            raise RuntimeError("Failed to fetch contributions from public page and no GITHUB_TOKEN set")
 
     updated_date = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     for theme in ("dark", "light"):

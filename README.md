@@ -91,6 +91,8 @@ Machine learning fundamentals, from-scratch implementations, and lab solutions.
 [![Portfolio](https://img.shields.io/badge/-Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=ffffff)](https://toghrulaliyev.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0d1117?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/aliyevtoghrul/)
 [![Kaggle](https://img.shields.io/badge/-Kaggle-0d1117?style=flat-square&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/toghrulaliyev)
+[![Medium](https://img.shields.io/badge/-Medium-0d1117?style=flat-square&logo=medium&logoColor=ffffff)](https://medium.com/@toghrul.aliyev)
+[![X](https://img.shields.io/badge/-X-0d1117?style=flat-square&logo=x&logoColor=ffffff)](https://x.com/ToghrulA69554)
 [![Email](https://img.shields.io/badge/-Email-0d1117?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:toghrulaliyev724@gmail.com)
 
 Open to collaborating on applied ML, data science, and systems projects. Let's get in touch.
