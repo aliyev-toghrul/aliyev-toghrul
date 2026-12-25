@@ -36,7 +36,7 @@ Gemma 4 (31B) autonomous bug-fixing agent for Google's Kaggle Gemma 4 Developer 
 </details>
 
 <details>
-<summary><strong>ember</strong> · Kotlin · Personal Android Productivity App</summary>
+<summary><strong>ember</strong> · Android · Personal Productivity App</summary>
 <br>
 Native Android productivity app with two-way Google Tasks synchronization.
 <br><a href="https://github.com/aliyev-toghrul/ember">View repository</a>
